@@ -1,0 +1,85 @@
+A ideia deste Desafio de Projeto é elaborar um website, utilizando uma estrutura bem básica, utilizando tags aprendidas durante as aulas práticas:
+ 
+Utilizar todas as tags explicadas nas aulas: <h1> até <h6>, <p>, <mark>, <small>, <i>, <u>, <strong>, <ol>, <ul>, <li>, <a>, <hr>, <sub>, <sup>, <blockquote>;
+Utilizar novas tags sugeridas: <font>, <del>, <b>, <abbr> (a ideia é buscar estas tags na internet, entender como ela funciona e utilizar no texto).
+
+
+matéria abaixo:
+
+texto principal: <h1>Facilitando a vida no HTML</h1>
+
+A família de tags <h1> até <h6> representa diferentes tamanhos de texto dentro da sua página HTML.  
+Com essas tags, você pode destacar a importância do conteúdo, como títulos e subtítulos.
+
+<h1>Exemplo</h1>  
+<h2>Exemplo</h2>  
+<h3>Exemplo</h3>  
+<h4>Exemplo</h4>  
+<h5>Exemplo</h5>  
+<h6>Exemplo</h6>
+
+Esses exemplos acima mostram a aplicação da família de tags "h" diretamente na palavra "Exemplo".
+
+Seguimos agora com a explicação da tag <mark>.  
+Essa tag serve para marcar ou destacar um trecho do texto.  
+<mark>Lembra o marca-texto que usamos no papel.</mark>
+
+O exemplo foi mostrado diretamente na explicação acima.
+
+Continuando com o tema "Facilitando a vida no HTML", vamos falar sobre a tag <p>.
+
+<p>A tag <p> organiza o texto em forma de parágrafo, deixando-o destacado e visível para o leitor da página.</p>
+
+O exemplo também foi mostrado na própria explicação acima.
+
+Agora vamos falar sobre como destacar um texto menor e ainda criar um link de retorno à página inicial.
+
+A tag <small> permite diminuir o tamanho de uma palavra ou frase, destacando-a.  
+Ela também pode ser usada em conjunto com links para segmentar a navegação da página sem recarregá-la, apenas direcionando o usuário.
+
+<i>Que tal incrementar o destaque usando itálico?  
+Para isso, você pode utilizar a tag <i>, que deixa o texto com estilo diferenciado e explicativo.</i>
+
+Falando em destaque, temos a tag <u>, que sublinha um texto ou título dentro do HTML.
+
+Outra opção é a tag <strong>, muito utilizada para destacar textos ou títulos em negrito com mais ênfase.
+
+Quando se trata de organizar a página com listas, o HTML oferece ótimas opções.  
+Você precisa escolher entre listas ordenadas (<ol>) ou desordenadas (<ul>), sempre utilizando a tag <li> para os itens.
+
+Ambas ajudam a organizar melhor o conteúdo da sua página.
+
+Para criar um link, usamos a tag <a>.  
+Ela permite conectar um link diretamente na página, trazendo mais interatividade.
+
+Dentro da tag <a>, você precisa usar o atributo href="" para definir o destino do link.
+
+Exemplo:  
+<a href="link aqui">Nome do link</a>
+
+Dessa forma, você conecta o leitor a um link externo.
+
+<hr>  
+A tag <hr> insere uma linha horizontal na sua página, separando visualmente os conteúdos.
+
+A tag <sub> adiciona uma subscrição abaixo da linha do texto.  
+É recomendada para destacar partes específicas do conteúdo.
+
+A tag <sup> adiciona uma subscrição acima da linha do texto, também útil para destacar partes específicas.
+
+Se quiser citar uma frase ou trecho de uma fonte externa, pode usar a tag <blockquote>.  
+Ela destaca o texto em bloco, separando-o do restante da página.
+
+Com a tag <font>, você pode personalizar a fonte do texto ou parágrafo.  
+(Obs: essa tag está obsoleta em HTML5, prefira usar CSS.)
+
+A tag <del> insere uma linha no meio da palavra ou frase, indicando que foi excluída ou rejeitada.
+
+Exemplo:  
+<del>blue</del>
+
+Para dar ênfase sem indicar importância, você pode usar a tag <b>, que deixa o texto em negrito.
+
+Por fim, temos a tag <abbr>, que serve para abreviar palavras ou expressões.
+
+
